@@ -1,0 +1,12 @@
+# PyTorch com CUDA: instale ANTES, com o comando do GUIA_LOCAL.md
+# (pip install torch --index-url https://download.pytorch.org/whl/cu124)
+tokenizers
+tiktoken
+numpy
+pandas
+matplotlib
+tqdm
+jupyterlab
+ipykernel
+# O código do livro vai sem dependências (evita TensorFlow):
+#   pip install --no-deps llms-from-scratch

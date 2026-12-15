@@ -1,3 +1,18 @@
+# Dados (o corpus é do professor; não vai para o repositório)
+corpus/
+*.zip
+*.npy
+
+# Checkpoints: grandes demais para o git. O README registra o SHA-256 de cada um.
+*.pt
+*.pt.tmp
+
+# Ambiente e Jupyter
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
